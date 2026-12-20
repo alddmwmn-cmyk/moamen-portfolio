@@ -163,10 +163,6 @@
         <button id="openSearchBtn" type="button" class="p-2 rounded-full hover:bg-white/15 transition-colors cursor-pointer" aria-label="Search">
           <i data-lucide="search" class="w-4 h-4"></i>
         </button>
-        <button id="openCustomizeBtn" type="button" class="px-2.5 py-1 rounded-md border border-white/50 text-xs font-semibold hover:bg-white hover:text-[#7c3500] transition-colors cursor-pointer flex items-center gap-1">
-          <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i>
-          <span class="hidden sm:inline">تخصيص</span>
-        </button>
         <button id="mobileMenuBtn" type="button" class="md:hidden p-2 rounded-full hover:bg-white/15 transition-colors cursor-pointer" aria-label="Menu">
           <i data-lucide="menu" class="w-5 h-5"></i>
         </button>
@@ -205,8 +201,6 @@
           </div>
         </div>
 
-        <!-- Hidden trigger kept for Customize compatibility -->
-        <button id="heroUploadTrigger" type="button" class="hidden" aria-label="Change cover photo"></button>
       </div>
 
       <!-- White Title Strip -->
@@ -342,16 +336,6 @@
           <!-- Populated dynamically -->
         </ul>
 
-        <!-- Interactive Add Course Form (So Moamen can add his exact studied courses) -->
-        <div class="pt-6 border-t border-gray-200 max-w-md mx-auto">
-          <p class="text-xs text-gray-500 mb-3">يمكنك إضافة الكورسات أو الشهادات التي درستها مباشرة إلى القائمة:</p>
-          <form id="addCourseForm" class="flex items-center gap-2">
-            <input id="newCourseInput" type="text" class="flex-1 border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-[#7c3500]" placeholder="مثال: كورس ميديا باينج / Copywriting..." />
-            <button type="submit" class="bg-brand hover:bg-[#5e2700] text-white px-4 py-2 rounded-lg text-sm font-bold cursor-pointer transition-colors shrink-0">
-              إضافة
-            </button>
-          </form>
-        </div>
       </div>
     </section>
 
@@ -381,7 +365,7 @@
           </button>
           <div class="accordion-content border-t border-gray-100">
             <div class="py-5 text-sm text-gray-600 leading-relaxed text-center max-w-2xl mx-auto space-y-2">
-              <p>جميع دراسات الحالة المعروضة تعكس مجالات العمل والمشاريع الفعلية. يمكنك إرفاق لقطات شاشة حقيقية من مدير الإعلانات (Ads Manager) داخل كل مشروع باستخدام زر <strong>"إرفاق صورة نتائج"</strong>.</p>
+              <p>جميع دراسات الحالة والأرقام المعروضة تعكس مشاريع وحملات فعلية، ويسعدني مشاركة المزيد من التفاصيل وخطط العمل عند التواصل المباشر.</p>
             </div>
           </div>
         </div>
@@ -442,42 +426,6 @@
     </div>
   </div>
 
-  <!-- Customize / Personal Links & Photo Modal -->
-  <div id="customizeModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl max-w-md w-full shadow-2xl p-6 space-y-5 max-h-[90vh] overflow-y-auto">
-      <div class="flex items-center justify-between border-b border-gray-200 pb-3">
-        <h3 class="font-bold text-lg text-brand">تخصيص بياناتك وصورتك</h3>
-        <button id="closeCustomizeBtn" type="button" class="p-1.5 rounded-lg hover:bg-gray-100 cursor-pointer">
-          <i data-lucide="x" class="w-5 h-5 text-gray-500"></i>
-        </button>
-      </div>
-
-      <div class="space-y-4 text-sm">
-        <div>
-          <label class="block font-bold text-gray-700 mb-1.5">صورتك الشخصية لغلاف الصفحة الرئيسية</label>
-          <input id="heroPhotoFile" type="file" accept="image/*" class="block w-full text-xs text-gray-600 file:me-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:bg-[#7c3500] file:text-white file:font-semibold hover:file:bg-[#5e2700] cursor-pointer" />
-          <button id="removeHeroPhotoBtn" type="button" class="mt-2 text-xs text-red-600 font-semibold hover:underline cursor-pointer">إزالة الصورة والعودة للشعار</button>
-        </div>
-
-        <div>
-          <label for="whatsappInput" class="block font-bold text-gray-700 mb-1">رقم واتساب (بالكود الدولي)</label>
-          <input id="whatsappInput" type="text" dir="ltr" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-[#7c3500]" placeholder="مثال: 2010xxxxxxxx" />
-        </div>
-
-        <div>
-          <label for="facebookInput" class="block font-bold text-gray-700 mb-1">رابط صفحة فيسبوك</label>
-          <input id="facebookInput" type="url" dir="ltr" class="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-[#7c3500]" placeholder="https://facebook.com/..." />
-        </div>
-      </div>
-
-      <div class="flex justify-end gap-2 pt-2 border-t border-gray-200">
-        <button id="saveCustomizeBtn" type="button" class="bg-brand hover:bg-[#5e2700] text-white px-5 py-2 rounded-lg text-sm font-bold cursor-pointer">حفظ التغييرات</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Hidden File Input for Uploading Case Study Result Screenshots -->
-  <input id="caseScreenshotInput" type="file" accept="image/*" multiple class="hidden" />
 
   <!-- Toast Banner -->
   <div id="toast" class="toast-msg fixed bottom-5 left-1/2 z-50 bg-[#1f2937] text-white px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold shadow-xl pointer-events-none"></div>
@@ -760,27 +708,9 @@
     function renderCourses() {
       const list = document.getElementById('coursesList');
       if (!list) return;
-      list.innerHTML = state.courses.map((course, idx) => `
-        <li class="group flex items-center justify-center gap-2 py-1">
-          <span>${course}</span>
-          <button type="button" data-remove-course="${idx}" class="remove-course-btn opacity-0 group-hover:opacity-100 text-gray-400 hover:text-red-600 transition-opacity cursor-pointer" title="حذف">
-            <i data-lucide="x" class="w-4 h-4"></i>
-          </button>
-        </li>
+      list.innerHTML = state.courses.map((course) => `
+        <li class="py-1">${course}</li>
       `).join('');
-
-      list.querySelectorAll('.remove-course-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const idx = Number(btn.getAttribute('data-remove-course'));
-          if (!Number.isNaN(idx)) {
-            state.courses.splice(idx, 1);
-            saveState();
-            renderCourses();
-          }
-        });
-      });
-
-      if (window.lucide) lucide.createIcons();
     }
 
     function renderResults() {
@@ -816,20 +746,6 @@
               <div class="flex items-center justify-center gap-1.5">
                 ${imgs.map((_, i) => `<button type="button" data-slide-dot="${c.id}:${i}" class="slide-dot-btn dot-indicator ${i === activeIdx ? 'active' : ''} cursor-pointer" aria-label="Slide ${i + 1}"></button>`).join('')}
               </div>
-            </div>
-          `;
-        } else {
-          galleryHtml = `
-            <div class="rounded-xl border border-dashed border-amber-900/30 bg-[#fdf8f4] p-6 text-center space-y-2.5">
-              <div class="w-10 h-10 mx-auto rounded-full bg-white text-brand flex items-center justify-center shadow-xs">
-                <i data-lucide="image-plus" class="w-5 h-5"></i>
-              </div>
-              <div class="text-xs sm:text-sm font-semibold text-brand">مساحة مرفقات النتائج ولقطات الشاشة (Ads Manager / Sheets)</div>
-              <p class="text-xs text-gray-500">يمكنك إرفاق صور النتائج الحقيقية الخاصة بهذا المشروع لتظهر كمعرض شرائح تفاعلي هنا</p>
-              <button type="button" data-upload-for="${c.id}" class="upload-case-btn inline-flex items-center gap-1.5 px-4 py-1.5 rounded-lg bg-brand text-white text-xs font-bold hover:bg-[#5e2700] transition-colors cursor-pointer">
-                <i data-lucide="upload" class="w-3.5 h-3.5"></i>
-                <span>إرفاق صورة نتائج</span>
-              </button>
             </div>
           `;
         }
@@ -869,29 +785,15 @@
               </div>
             </div>
 
-            <div class="pt-2 space-y-3">
-              <div class="text-xs font-bold text-brand underline underline-offset-4">النتائج والمرفقات بالأسفل</div>
-              ${galleryHtml}
-              ${imgs.length > 0 ? `
-                <div>
-                  <button type="button" data-upload-for="${c.id}" class="upload-case-btn text-xs font-semibold text-brand hover:underline cursor-pointer inline-flex items-center gap-1">
-                    <i data-lucide="plus-circle" class="w-3.5 h-3.5"></i>
-                    <span>إضافة صورة نتائج أخرى</span>
-                  </button>
-                </div>
-              ` : ''}
-            </div>
+            ${imgs.length > 0 ? `
+              <div class="pt-2 space-y-3">
+                <div class="text-xs font-bold text-brand underline underline-offset-4">النتائج والمرفقات بالأسفل</div>
+                ${galleryHtml}
+              </div>
+            ` : ''}
           </article>
         `;
       }).join('');
-
-      // Attach listeners for uploaded galleries & buttons
-      container.querySelectorAll('.upload-case-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          state.activeUploadProjectId = btn.getAttribute('data-upload-for');
-          document.getElementById('caseScreenshotInput').click();
-        });
-      });
 
       container.querySelectorAll('.slide-prev-btn').forEach((btn) => {
         btn.addEventListener('click', () => {
@@ -924,36 +826,7 @@
       if (window.lucide) lucide.createIcons();
     }
 
-    function openWhatsAppOrPrompt() {
-      if (state.whatsappNumber && state.whatsappNumber.trim()) {
-        const digits = state.whatsappNumber.replace(/[^\d]/g, '');
-        if (digits) {
-          window.open(`https://wa.me/${digits}`, '_blank', 'noopener');
-          return;
-        }
-      }
-      openCustomizeModal();
-      showToast('أضف رقم واتساب الخاص بك هنا لتفعيل الزر مباشرة');
-    }
 
-    function openFacebookOrPrompt() {
-      if (state.facebookUrl && state.facebookUrl.trim()) {
-        window.open(state.facebookUrl.trim(), '_blank', 'noopener');
-        return;
-      }
-      openCustomizeModal();
-      showToast('أضف رابط صفحتك على فيسبوك هنا لتفعيل الزر مباشرة');
-    }
-
-    function openCustomizeModal() {
-      document.getElementById('whatsappInput').value = state.whatsappNumber;
-      document.getElementById('facebookInput').value = state.facebookUrl;
-      document.getElementById('customizeModal').classList.remove('hidden');
-    }
-
-    function closeCustomizeModal() {
-      document.getElementById('customizeModal').classList.add('hidden');
-    }
 
     function renderSearchResults(query) {
       const box = document.getElementById('searchResults');
@@ -1043,18 +916,6 @@
       });
     });
 
-    document.getElementById('addCourseForm').addEventListener('submit', (e) => {
-      e.preventDefault();
-      const input = document.getElementById('newCourseInput');
-      const val = input.value.trim();
-      if (!val) return;
-      state.courses.push(val);
-      input.value = '';
-      saveState();
-      renderCourses();
-      showToast('تمت إضافة الكورس إلى القائمة');
-    });
-
     function syncSocialLinks() {
       const digits = (state.whatsappNumber || '').replace(/[^\d]/g, '');
       const waHref = digits ? `https://wa.me/${digits}` : 'https://wa.me/201095775234';
@@ -1088,73 +949,6 @@
 
     document.getElementById('searchInput').addEventListener('input', (e) => {
       renderSearchResults(e.target.value);
-    });
-
-    // Customize Modal & Photo Upload
-    document.getElementById('openCustomizeBtn').addEventListener('click', openCustomizeModal);
-    document.getElementById('heroUploadTrigger').addEventListener('click', openCustomizeModal);
-    document.getElementById('closeCustomizeBtn').addEventListener('click', closeCustomizeModal);
-    document.getElementById('customizeModal').addEventListener('click', (e) => {
-      if (e.target.id === 'customizeModal') closeCustomizeModal();
-    });
-
-    document.getElementById('saveCustomizeBtn').addEventListener('click', () => {
-      state.whatsappNumber = document.getElementById('whatsappInput').value.trim();
-      state.facebookUrl = document.getElementById('facebookInput').value.trim();
-      saveState();
-      syncSocialLinks();
-      closeCustomizeModal();
-      showToast('تم حفظ بيانات التواصل بنجاح');
-    });
-
-    document.getElementById('heroPhotoFile').addEventListener('change', (e) => {
-      const file = e.target.files && e.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = () => {
-        const img = document.getElementById('heroPhotoImg');
-        img.src = reader.result;
-        img.classList.remove('hidden');
-        document.getElementById('heroPhotoOverlay').classList.remove('hidden');
-        document.getElementById('heroMonogramWrap').classList.add('hidden');
-        document.getElementById('removeHeroPhotoBtn').classList.remove('hidden');
-        showToast('تم تحديث صورة الغلاف بنجاح');
-      };
-      reader.readAsDataURL(file);
-    });
-
-    document.getElementById('removeHeroPhotoBtn').addEventListener('click', () => {
-      const img = document.getElementById('heroPhotoImg');
-      img.src = '';
-      img.classList.add('hidden');
-      document.getElementById('heroPhotoOverlay').classList.add('hidden');
-      document.getElementById('heroMonogramWrap').classList.remove('hidden');
-      document.getElementById('removeHeroPhotoBtn').classList.add('hidden');
-      document.getElementById('heroPhotoFile').value = '';
-      showToast('تمت إزالة الصورة');
-    });
-
-    document.getElementById('caseScreenshotInput').addEventListener('change', (e) => {
-      const files = Array.from(e.target.files || []);
-      const projectId = state.activeUploadProjectId;
-      if (!files.length || !projectId) return;
-      if (!state.projectImages[projectId]) state.projectImages[projectId] = [];
-
-      let loaded = 0;
-      files.forEach((file) => {
-        const reader = new FileReader();
-        reader.onload = () => {
-          state.projectImages[projectId].push(reader.result);
-          loaded += 1;
-          if (loaded === files.length) {
-            state.slideIndexes[projectId] = state.projectImages[projectId].length - 1;
-            renderResults();
-            showToast('تمت إضافة صور النتائج إلى دراسة الحالة');
-          }
-        };
-        reader.readAsDataURL(file);
-      });
-      e.target.value = '';
     });
 
     // Init
